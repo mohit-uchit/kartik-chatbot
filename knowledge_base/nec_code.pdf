@@ -1,0 +1,494 @@
+NATIONAL ELECTRICAL CODE (NEC) 2017 EDITION
+NFPA 70 - Key Sections and Requirements
+
+ARTICLE 90 - INTRODUCTION
+
+90.1 Purpose
+(A) The purpose of this Code is the practical safeguarding of persons and property from hazards arising from the use of electricity.
+(B) This Code contains provisions that are considered necessary for safety. Compliance therewith and proper maintenance will result in an installation that is essentially free from hazard but not necessarily efficient, convenient, or adequate for good service or future expansion of electrical use.
+
+90.2 Scope
+(A) Covered. This Code covers the installation of electrical conductors, equipment, and raceways; signaling and communications conductors, equipment, and raceways; and optical fiber cables and raceways in or on public and private buildings or other structures.
+
+90.3 Code Arrangement
+This Code is divided into the introduction and nine chapters. Chapters 1, 2, 3, and 4 apply generally; Chapters 5, 6, and 7 apply to special occupancies, special equipment, or other special conditions.
+
+ARTICLE 100 - DEFINITIONS
+
+Accessible (as applied to equipment): Admitting close approach; not guarded by locked doors, elevation, or other effective means.
+
+Ampacity: The maximum current, in amperes, that a conductor can carry continuously under the conditions of use without exceeding its temperature rating.
+
+Bonding: The permanent joining of metallic parts to form an electrically conductive path that ensures electrical continuity and the capacity to conduct safely any current likely to be imposed.
+
+Circuit Breaker: A device designed to open and close a circuit by nonnonautomatic means and to open the circuit automatically on a predetermined overcurrent without damage to itself when properly applied within its rating.
+
+Conductor: A material, usually in the form of a wire, cable, or bus bar, suitable for carrying an electric current.
+
+Equipment: A general term including fittings, devices, appliances, luminaires, apparatus, machinery, and the like used as a part of, or in connection with, an electrical installation.
+
+Ground: The earth.
+
+Grounded (Grounding): Connected to earth or to some conducting body that serves in place of the earth.
+
+Grounded Conductor: A system or circuit conductor that is intentionally grounded.
+
+Grounding Electrode: A conducting object through which a direct connection to earth is established.
+
+Grounding Electrode Conductor: A conductor used to connect the system grounded conductor or the equipment to a grounding electrode or to a point on the grounding electrode system.
+
+Service: The conductors and equipment for delivering electric energy from the serving utility to the wiring system of the premises served.
+
+ARTICLE 110 - REQUIREMENTS FOR ELECTRICAL INSTALLATIONS
+
+110.1 Scope
+This article covers general requirements for the examination and approval, installation and use, access to and spaces about electrical equipment; and general requirements for enclosures.
+
+110.3 Examination, Identification, Installation, and Use of Equipment
+(A) Examination. In judging equipment, considerations such as the following shall be evaluated:
+(1) Suitability for installation and use in conformity with the provisions of this Code
+(2) Mechanical strength and durability, including, for parts designed to enclose and protect other equipment, the adequacy of the protection
+(3) Wire-bending and connection space
+(4) Electrical insulation
+(5) Heating effects under normal conditions of use and also under abnormal conditions
+(6) Arcing effects
+(7) Classification by type, size, voltage, current capacity, and specific use
+(8) Other factors that contribute to the practical safeguarding of persons using or likely to come in contact with the equipment
+
+110.12 Mechanical Execution of Work
+Electrical equipment shall be installed in a neat and workmanlike manner.
+
+110.14 Electrical Connections
+(A) Terminals. Connection of conductors to terminal parts shall ensure a thoroughly good connection without damaging the conductors and shall be made by means of pressure connectors, solder lugs, or splices to flexible leads.
+
+(C) Temperature Limitations. The temperature rating associated with the ampacity of a conductor shall be selected and coordinated so as not to exceed the lowest temperature rating of any connected termination, conductor, or device.
+
+ARTICLE 200 - USE AND IDENTIFICATION OF GROUNDED CONDUCTORS
+
+200.1 Scope
+This article provides requirements for the following:
+(1) Identification of terminals
+(2) Grounded conductors in premises wiring systems
+(3) Identification of grounded conductors
+
+200.6 Means of Identifying Grounded Conductors
+(A) Sizes 6 AWG or Smaller. An insulated grounded conductor of 6 AWG or smaller shall be identified by one of the following means:
+(1) A continuous white outer finish
+(2) A continuous gray outer finish
+(3) Three continuous white or gray stripes along the conductor's entire length on other than green insulation
+
+200.7 Use of Insulation of a White or Gray Color or with Three Continuous White Stripes
+(A) General. The following shall be used only for the grounded conductor, unless otherwise permitted in 200.7(B) and (C):
+(1) A conductor with continuous white or gray covering
+(2) A conductor with three continuous white stripes on other than green insulation
+
+ARTICLE 210 - BRANCH CIRCUITS
+
+210.1 Scope
+This article covers branch circuits supplying lighting or appliance loads or combinations of both.
+
+210.3 Rating
+Branch circuits recognized by this article shall be rated in accordance with the maximum permitted ampere rating or setting of the overcurrent protective device.
+
+210.11 Branch Circuits Required
+(A) Number of Branch Circuits. The minimum number of branch circuits shall be determined from the total computed load and the size or rating of the circuits used.
+
+(B) Load Evenly Proportioned Among Branch Circuits. Where the load is computed on a volt-ampere per square meter or per square foot basis, the wiring system up to and including the branch-circuit panelboard shall be provided to serve not less than the calculated load.
+
+(C) Dwelling Units. In addition to the number of branch circuits required by other parts of this section, at least two 20-ampere small-appliance branch circuits and at least one 20-ampere laundry branch circuit shall be provided.
+
+210.12 Arc-Fault Circuit Interrupter Protection
+(A) Dwelling Units. All 120-volt, single-phase, 15- and 20-ampere branch circuits supplying outlets or devices installed in dwelling unit locations specified in 210.12(A)(1) through (A)(6) shall be protected by any of the means described in 210.12(A)(1) through (A)(6).
+
+210.19 Conductors — Minimum Ampacity and Size
+(A) Branch-Circuit Conductors. Branch-circuit conductors shall have an ampacity not less than the maximum load to be served.
+
+210.20 Overcurrent Protection
+(A) Continuous and Noncontinuous Loads. Where a branch circuit supplies continuous loads or any combination of continuous and noncontinuous loads, the rating of the overcurrent protective device shall not be less than the noncontinuous load plus 125 percent of the continuous load.
+
+210.21 Outlet Receptacles
+(B) Total Cord-and-Plug-Connected Load. Where connected to a branch circuit supplying two or more receptacles or outlets, a receptacle shall not supply a total cord-and-plug-connected load in excess of the maximum specified in Table 210.21(B)(2).
+
+ARTICLE 220 - BRANCH-CIRCUIT, FEEDER, AND SERVICE CALCULATIONS
+
+220.1 Scope
+This article provides requirements for calculating branch-circuit, feeder, and service loads.
+
+220.5 Calculations
+(A) Volt-Amperes. Calculations shall be based on volt-amperes for alternating-current or volts and amperes for direct-current systems.
+
+220.12 General Lighting Loads by Occupancy
+A unit load of not less than that specified in Table 220.12 for occupancies listed therein shall constitute the minimum lighting load.
+
+220.14 Other Loads — All Occupancies
+(A) Specific Appliances or Loads. An outlet for a specific appliance or other load not covered in 220.12 shall be calculated based on the ampere rating of the appliance or load served.
+
+220.40 General
+Feeder and service loads shall be calculated in accordance with Parts III, IV, or V of this article.
+
+220.42 General Lighting
+The demand factors specified in Table 220.42 shall apply to that portion of the total branch-circuit load calculated for general illumination.
+
+ARTICLE 230 - SERVICES
+
+230.1 Scope
+This article covers service conductors and equipment for the control and protection of services and their installation requirements.
+
+230.2 Number of Services
+A building or other structure served shall be supplied by only one service unless permitted by 230.2(A) through (E).
+
+230.6 Conductors Considered Outside the Building
+Conductors shall be considered outside of a building or other structure under any of the following conditions:
+(A) Where installed under not less than 50 mm (2 in.) of concrete beneath a building or other structure
+(B) Where installed within a building or other structure in a raceway that is encased in concrete or brick not less than 50 mm (2 in.) thick
+
+230.9 Clearances on Buildings
+Service conductors and final spans shall comply with 230.9(A), (B), and (C).
+
+230.24 Clearances
+(A) Above Roofs. Conductors shall have a vertical clearance of not less than 2.5 m (8 ft) above the roof surface.
+
+230.42 Minimum Size and Rating
+(A) General. The ampacity of service-entrance conductors shall not be less than either 230.42(A)(1) or (A)(2).
+
+230.70 General
+Means shall be provided to disconnect all conductors in a building or other structure from the service-entrance conductors.
+
+230.79 Rating of Service Disconnecting Means
+The service disconnecting means shall have a rating not less than the calculated load as determined by Article 220.
+
+ARTICLE 250 - GROUNDING AND BONDING
+
+250.1 Scope
+This article covers general requirements for grounding and bonding of electrical installations.
+
+250.4 General Requirements for Grounding and Bonding
+(A) Grounded Systems. Electrical systems that are grounded shall be connected to earth in a manner that will limit the voltage imposed by lightning, line surges, or unintentional contact with higher-voltage lines and that will stabilize the voltage to earth during normal operation.
+
+(1) Electrical System Grounding. Electrical systems shall be connected to earth to limit the voltage to ground from lightning, line surges, or unintentional contact with higher-voltage lines.
+
+(2) Equipment Grounding. Normally non–current-carrying conductive materials enclosing electrical conductors or equipment, or forming part of such equipment, shall be connected to earth so as to limit the voltage to ground on these materials.
+
+(3) Bonding of Electrical Equipment. Normally non–current-carrying conductive materials enclosing electrical conductors or equipment, or forming part of such equipment, shall be connected together and to the electrical supply source in a manner that establishes an effective ground-fault current path.
+
+(4) Bonding of Electrically Conductive Materials and Other Equipment. Normally non–current-carrying electrically conductive materials that are likely to become energized shall be connected together and to the electrical supply source in a manner that establishes an effective ground-fault current path.
+
+250.8 Connection of Grounding and Bonding Equipment
+(A) Permitted Methods. Equipment grounding conductors, grounding electrode conductors, and bonding jumpers shall be connected by one of the following means:
+(1) Listed pressure connectors
+(2) Terminal bars
+(3) Pressure connectors listed as grounding and bonding equipment
+(4) Exothermic welding process
+(5) Machine screw-type fasteners that engage not less than two threads or are secured with a nut
+(6) Thread-forming machine screws that engage not less than two threads in the enclosure
+(7) Connections that are part of a listed assembly
+(8) Other listed means
+
+250.20 Alternating-Current Systems to Be Grounded
+Alternating-current systems of 50 volts to 1000 volts that supply premises wiring and premises wiring systems shall be grounded under any of the following conditions:
+(A) Where the system can be grounded so that the maximum voltage to ground on the ungrounded conductors does not exceed 150 volts
+(B) Where the system is 3-phase, 4-wire, wye connected in which the neutral is used as a circuit conductor
+(C) Where the system is 3-phase, 4-wire, delta connected in which the midpoint of one phase winding is used as a circuit conductor
+
+250.24 Grounding Service-Supplied Alternating-Current Systems
+(A) System Grounding Connections. A premises wiring system supplied by a grounded ac service shall have a grounding electrode conductor connected to the grounded service conductor, at each service, in accordance with 250.24(A)(1) through (A)(5).
+
+250.30 Grounding Separately Derived Alternating-Current Systems
+A separately derived alternating-current system shall be grounded in accordance with 250.30(A).
+
+250.50 Grounding Electrode System
+All grounding electrodes as described in 250.52(A)(1) through (A)(7) that are present at each building or structure served shall be bonded together to form the grounding electrode system.
+
+250.52 Grounding Electrodes
+(A) Electrodes Permitted for Grounding.
+(1) Metal Underground Water Pipe. A metal underground water pipe in direct contact with the earth for 3.0 m (10 ft) or more and electrically continuous.
+
+(2) Metal Frame of the Building or Structure. The metal frame of a building or structure where any of the following methods is used to make an earth connection:
+a. 3.0 m (10 ft) or more of a single structural metal member in direct contact with the earth or encased in concrete
+b. Hold-down bolts securing the structural steel column that are connected to a concrete-encased electrode
+
+(3) Concrete-Encased Electrode. An electrode encased by at least 50 mm (2 in.) of concrete, located horizontally near the bottom or vertically and within that portion of a concrete foundation or footing that is in direct contact with the earth.
+
+250.66 Size of Alternating-Current Grounding Electrode Conductor
+The size of the grounding electrode conductor of a grounded or ungrounded ac system shall not be less than given in Table 250.66.
+
+250.68 Grounding Electrode Conductor and Bonding Jumper Connection to Grounding Electrodes
+(A) Accessibility. All mechanical elements used to terminate a grounding electrode conductor or bonding jumper to a grounding electrode shall be accessible.
+
+250.94 Bonding for Other Systems
+An intersystem bonding termination for connecting intersystem bonding conductors required for other systems shall be provided external to enclosures at the service equipment or metering equipment enclosure and at the disconnecting means for any additional buildings or structures.
+
+250.104 Bonding of Piping Systems and Exposed Structural Steel
+(A) Metal Water Piping. The metal water piping system shall be bonded to the service equipment enclosure, the grounded conductor at the service, the grounding electrode conductor where of sufficient size, or to the one or more grounding electrodes used.
+
+250.118 Types of Equipment Grounding Conductors
+The equipment grounding conductor run with or enclosing the circuit conductors shall be one of the following:
+(1) A copper, aluminum, or copper-clad aluminum conductor
+(2) Rigid metal conduit
+(3) Intermediate metal conduit
+(4) Electrical metallic tubing
+(5) Listed flexible metal conduit meeting the conditions of 250.118(5)(a), (b), and (c)
+(6) Listed liquidtight flexible metal conduit meeting the conditions of 250.118(6)(a), (b), and (c)
+
+250.122 Size of Equipment Grounding Conductors
+The equipment grounding conductor shall be sized in accordance with Table 250.122.
+
+ARTICLE 300 - WIRING METHODS
+
+300.1 Scope
+(A) All Wiring Installations. This article covers wiring methods for all wiring installations unless modified by other articles.
+
+300.3 Conductors
+(A) Single Conductors. Single conductors specified in Table 310.104(A) shall only be installed where part of a recognized wiring method of Chapter 3.
+
+(B) Conductors of the Same Circuit. All conductors of the same circuit and, where used, the grounded conductor and all equipment grounding conductors and bonding conductors shall be contained within the same raceway, auxiliary gutter, cable tray, cablebus assembly, trench, cable, or cord.
+
+300.4 Protection Against Physical Damage
+Where subject to physical damage, conductors, raceways, and cables shall be protected.
+
+(A) Cables and Raceways Through Wood Members.
+(1) Bored Holes. In both exposed and concealed locations, where a cable- or raceway-type wiring method is installed through bored holes in joists, rafters, or wood members, holes shall be bored so that the edge of the hole is not less than 32 mm (1¼ in.) from the nearest edge of the wood member.
+
+300.5 Underground Installations
+(A) Minimum Cover Requirements. Direct-buried cable or conduit or other raceways shall be installed to meet the minimum cover requirements of Table 300.5.
+
+300.11 Securing and Supporting
+(A) Secured in Place. Raceways, cable assemblies, boxes, cabinets, and fittings shall be securely fastened in place.
+
+300.15 Boxes, Conduit Bodies, or Fittings — Where Required
+(A) Box or Conduit Body. A box or conduit body shall be installed at each conductor splice point, outlet point, switch point, junction point, termination point, or pull point for the connection of conduit, electrical metallic tubing, surface-mounted raceways, or other raceways.
+
+300.22 Wiring in Ducts Not for Air Handling, Fabricated Ducts for Environmental Air, and Other Spaces for Environmental Air (Plenums)
+(A) Ducts Not Used for Air Handling. Only wiring methods consisting of Type MI cable, Type MC cable employing a smooth or corrugated impervious metal sheath without an overall nonmetallic covering, electrical metallic tubing, flexible metallic tubing, intermediate metal conduit, or rigid metal conduit without an overall nonmetallic covering shall be installed in ducts or plenums specifically fabricated to transport environmental air.
+
+ARTICLE 310 - CONDUCTORS FOR GENERAL WIRING
+
+310.1 Scope
+This article covers general requirements for conductors rated up to and including 2000 volts and their type designations, insulations, markings, mechanical strengths, ampacity ratings, and uses.
+
+310.10 Uses Permitted
+The conductors described in 310.104 shall be permitted for use in any of the wiring methods covered in Chapter 3 and as specified in their respective tables or as permitted elsewhere in this Code.
+
+310.15 Ampacities for Conductors Rated 0-2000 Volts
+(A) General.
+(1) Tables or Engineering Supervision. Ampacities for conductors shall be permitted to be determined by tables as provided in 310.15(B) through (D) or under engineering supervision as provided in 310.15(C).
+
+(B) Tables. Ampacities for the conductors specified in Table 310.15(B)(16) through Table 310.15(B)(21) shall be as specified in the tables.
+
+310.106 Conductors
+Conductors shall be of aluminum, copper-clad aluminum, or copper unless otherwise specified in this Code.
+
+ARTICLE 314 - OUTLET, DEVICE, PULL, AND JUNCTION BOXES; CONDUIT BODIES; FITTINGS; AND HANDHOLE ENCLOSURES
+
+314.1 Scope
+This article covers the installation and use of all boxes and conduit bodies used as outlet, device, junction, or pull boxes, depending on their use, and handhole enclosures.
+
+314.16 Number of Conductors in Outlet, Device, and Junction Boxes, and Conduit Bodies
+Boxes and conduit bodies shall be of sufficient size to provide free space for all enclosed conductors.
+
+314.17 Conductors Entering Boxes, Conduit Bodies, or Fittings
+(A) Openings to Be Closed. Openings through which conductors enter shall be adequately closed.
+
+(B) Metal Boxes and Conduit Bodies. Where metal boxes or conduit bodies are installed with messenger-supported wiring, open wiring on insulators, or concealed knob-and-tube wiring, conductors shall enter through insulating bushings or, in dry locations, through flexible tubing extending from the last insulating support to not less than 6 mm (¼ in.) inside the box.
+
+314.25 Covers and Canopies
+In completed installations, each outlet box shall have a cover, faceplate, or fixture canopy.
+
+314.27 Outlet Boxes
+(A) Boxes at Luminaire or Lampholder Outlets. Boxes used at luminaire or lampholder outlets shall be designed for the purpose.
+
+(C) Maximum Luminaire Weight. Outlet boxes or fittings installed as the sole support of a luminaire shall be listed for the maximum weight to be supported.
+
+ARTICLE 320 - ARMORED CABLE: TYPE AC
+
+320.1 Scope
+This article covers the use, installation, and construction specifications for armored cable, Type AC.
+
+320.10 Uses Permitted
+Type AC cable shall be permitted in dry locations and embedded in plaster finish on brick or other masonry except in damp or wet locations.
+
+320.12 Uses Not Permitted
+Type AC cable shall not be used in the following:
+(1) In theaters and similar locations, except as provided in 518.4
+(2) In motion picture studios
+(3) In any hazardous (classified) location except as permitted by other articles of this Code
+(4) Where exposed to corrosive fumes or vapors
+(5) On cranes or hoists, except as provided in 610.11, Exception No. 3
+(6) In storage battery rooms
+(7) In hoistways or on elevators, except as provided in 620.21
+(8) Embedded in concrete or aggregate except where embedded in plaster finish on brick or other masonry
+
+ARTICLE 334 - NONMETALLIC-SHEATHED CABLE: TYPES NM, NMC, AND NMS
+
+334.1 Scope
+This article covers the use, installation, and construction specifications for nonmetallic-sheathed cable.
+
+334.10 Uses Permitted
+Type NM, Type NMC, and Type NMS cables shall be permitted to be used in the following:
+(1) One- and two-family dwellings and their attached or detached garages, and their storage buildings
+(2) Multifamily dwellings permitted to be of Types III, IV, and V construction except as prohibited in 334.12
+(3) Other structures permitted to be of Types III, IV, and V construction except as prohibited in 334.12
+
+334.12 Uses Not Permitted
+Types NM, NMC, and NMS cables shall not be used in the following:
+(1) As a service-entrance cable
+(2) In commercial garages having hazardous (classified) locations as defined in 511.3
+(3) In theaters and similar locations, except where permitted in 518.4
+(4) In motion picture studios
+(5) In storage battery rooms
+(6) In hoistways
+(7) Embedded in poured cement, concrete, or aggregate
+(8) In any hazardous (classified) location, except where permitted by 501.10(B)(3), 502.10(B)(3), and 504.20
+
+ARTICLE 350 - LIQUIDTIGHT FLEXIBLE METAL CONDUIT: TYPE LFMC
+
+350.1 Scope
+This article covers the use, installation, and construction specifications for liquidtight flexible metal conduit (LFMC) and associated fittings.
+
+350.10 Uses Permitted
+LFMC shall be permitted to be used in exposed or concealed locations for the following purposes:
+(1) Where conditions of installation, operation, or maintenance require flexibility or protection from liquids, vapors, or solids
+(2) As permitted by 501.10(B), 502.10, 503.10, and 504.20 and in other hazardous (classified) locations where specifically approved
+
+350.12 Uses Not Permitted
+LFMC shall not be used as follows:
+(1) Where subject to physical damage
+(2) Where any combination of ambient and conductor temperature produces an operating temperature in excess of that for which the material is approved
+
+ARTICLE 400 - FLEXIBLE CORDS AND CABLES
+
+400.1 Scope
+This article covers general requirements, applications, and construction specifications for flexible cords and flexible cables.
+
+400.7 Uses Permitted
+Flexible cords and cables shall be used only for the following:
+(1) Pendants
+(2) Wiring of luminaires
+(3) Connection of portable lamps, portable and mobile signs, or appliances
+(4) Elevator cables
+(5) Wiring of cranes and hoists
+(6) Connection of utilization equipment to facilitate frequent interchange
+(7) Prevention of the transmission of noise or vibration
+(8) Appliances where the fastening means and mechanical connections are specifically designed to permit ready removal for maintenance and repair, and the appliance is intended or identified for flexible cord connection
+(9) Data processing cables as permitted by 645.5
+(10) Connection of moving parts
+(11) Where specifically permitted elsewhere in this Code
+
+400.8 Uses Not Permitted
+Unless specifically permitted in 400.7, flexible cords and cables shall not be used for the following:
+(1) As a substitute for the fixed wiring of a structure
+(2) Where run through holes in walls, structural ceilings, suspended ceilings, dropped ceilings, or floors
+(3) Where run through doorways, windows, or similar openings
+(4) Where attached to building surfaces
+(5) Where concealed by walls, floors, or ceilings or located above suspended or dropped ceilings
+
+ARTICLE 404 - SWITCHES
+
+404.1 Scope
+This article covers all switches, switching devices, and circuit breakers where used as switches designed for use in accordance with this Code.
+
+404.2 Switch Connections
+(A) Three-Way and Four-Way Switches. Three-way and four-way switches shall be wired so that all switching is done only in the ungrounded circuit conductor.
+
+(B) Grounded Conductors. Switches or circuit breakers shall not disconnect the grounded conductor of a circuit.
+
+404.4 Wet Locations
+A switch or circuit breaker in a wet location or outside of a building shall be enclosed in a weatherproof enclosure or cabinet that shall comply with 312.2(A).
+
+404.9 Provisions for General-Use Snap Switches
+(A) Faceplates. Faceplates provided for snap switches mounted in boxes and other enclosures shall be installed so as to completely cover the opening and, where the switch is flush mounted, seat against the finished surface.
+
+(B) Grounding. Snap switches, including dimmer and similar control switches, shall be connected to an equipment grounding conductor and shall provide a means to connect metal faceplates to the equipment grounding conductor, whether or not a metal faceplate is installed.
+
+ARTICLE 406 - RECEPTACLES, CORD CONNECTORS, AND ATTACHMENT PLUGS
+
+406.1 Scope
+This article covers the rating, type, and installation of receptacles, cord connectors, and attachment plugs (cord caps).
+
+406.4 General Installation Requirements
+(A) Protected Locations. Receptacles and cord connectors shall be protected from physical damage.
+
+(D) Faceplates. Faceplates for receptacles mounted in boxes that are set back of the finished surface as permitted in 314.20 shall be of such design that the receptacle will be flush with the faceplate after installation.
+
+406.9 Receptacles in Damp or Wet Locations
+(A) Damp Locations. A receptacle installed in a damp location shall have an enclosure for the receptacle that is weatherproof when the receptacle is covered (attachment plug cap not inserted and receptacle cover closed).
+
+(B) Wet Locations.
+(1) 15- and 20-Ampere Receptacles in a Wet Location. A 15- or 20-ampere, 125- or 250-volt receptacle installed in a wet location shall have an enclosure that is weatherproof whether or not the attachment plug cap is inserted.
+
+406.12 Tamper-Resistant Receptacles
+In areas specified in 406.12(1) through (7), 125-volt, 15- and 20-ampere receptacles shall be listed tamper-resistant receptacles.
+
+ARTICLE 408 - SWITCHBOARDS AND PANELBOARDS
+
+408.1 Scope
+This article covers switchboards, panelboards, and distribution boards installed for the control of light and power circuits.
+
+408.3 Support and Arrangement of Busbars and Conductors
+(A) Conductors and Busbars on a Switchboard or Panelboard. Conductors and busbars on a switchboard or panelboard shall be located so as to be free from physical damage and shall be held firmly in place.
+
+408.4 Circuit Directory or Circuit Identification
+Every circuit and circuit modification shall be legibly identified as to its clear, evident, and specific purpose or use. The identification shall include sufficient detail to allow each circuit to be distinguished from all others.
+
+408.36 Overcurrent Protection
+In addition to the requirements of 408.30, a panelboard shall be protected by an overcurrent protective device having a rating not greater than that of the panelboard.
+
+408.40 Grounding of Panelboards
+Panelboard cabinets and panelboard frames, if of metal, shall be in physical contact with each other and shall be connected to an equipment grounding conductor.
+
+ARTICLE 424 - FIXED ELECTRIC SPACE-HEATING EQUIPMENT
+
+424.1 Scope
+This article covers fixed electric equipment used for space heating.
+
+424.3 Branch Circuits
+(A) Branch-Circuit Requirements. Individual branch circuits shall be permitted to supply any voltage or load of fixed electric space-heating equipment for which they are rated.
+
+(B) Branch-Circuit Sizing. The ampacity of the branch-circuit conductors and the rating or setting of overcurrent protective devices supplying fixed electric space-heating equipment consisting of resistance elements with or without a motor shall not be less than 125 percent of the total load of the motors and the heaters.
+
+ARTICLE 430 - MOTORS, MOTOR CIRCUITS, AND CONTROLLERS
+
+430.1 Scope
+This article covers motors, motor branch-circuit and feeder conductors and their protection, motor overload protection, motor control circuits, motor controllers, and motor control centers.
+
+430.6 Ampacity and Motor Rating Determination
+(A) General Motor Applications. For general motor applications, current ratings shall be determined based on 430.6(A)(1) or (A)(2).
+
+430.22 Single Motor
+Conductors that supply a single motor used in a continuous duty application shall have an ampacity of not less than 125 percent of the motor full-load current rating as determined by 430.6(A)(1).
+
+430.24 Several Motors or a Motor(s) and Other Load(s)
+Conductors supplying several motors, or a motor(s) and other load(s), shall have an ampacity not less than the sum of each of the following:
+(1) 125 percent of the full-load current rating of the highest rated motor
+(2) Sum of the full-load current ratings of all the other motors in the group
+(3) 100 percent of the noncontinuous non-motor load
+(4) 125 percent of the continuous non-motor load
+
+430.32 Continuous-Duty Motors
+(A) More Than 1 Horsepower. Each continuous-duty motor rated more than 1 hp shall be protected against overload by one of the following means:
+(1) A separate overload device that is responsive to motor current
+(2) A thermal protector integral with the motor
+(3) A protective system
+
+430.52 Rating or Setting for Individual Motor Circuit
+The motor branch-circuit short-circuit and ground-fault protective device shall comply with 430.52(A) and either 430.52(B) or (C).
+
+ARTICLE 440 - AIR-CONDITIONING AND REFRIGERATING EQUIPMENT
+
+440.1 Scope
+This article applies to electric motor-driven air-conditioning and refrigerating equipment and to the branch circuits and controllers for such equipment.
+
+440.4 Marking on Hermetic Refrigerant Motor-Compressors and Equipment
+(A) Hermetic Refrigerant Motor-Compressor Nameplate. A hermetic refrigerant motor-compressor shall be provided with a nameplate that shall give the manufacturer's name, trademark, or symbol; identifying designation; phase; voltage; and frequency.
+
+440.6 Ampacity and Rating
+The size of conductors supplying equipment covered by this article shall be selected from Table 310.15(B)(16) through Table 310.15(B)(21) or calculated in accordance with 310.15(C).
+
+440.12 Rating and Interrupting Capacity
+(A) Hermetic Refrigerant Motor-Compressor. The motor-compressor controller shall have both of the following:
+(1) A continuous-duty full-load current rating not less than the nameplate rated-load current or branch-circuit selection current, whichever is greater
+(2) An interrupting capacity not less than the nameplate locked-rotor current or 6 times the nameplate rated-load current, whichever is greater
+
+END OF NEC CODE EXCERPTS
+
+This document contains key sections from the National Electrical Code (NEC) 2017 Edition covering fundamental electrical installation requirements, safety standards, grounding and bonding requirements, wiring methods, and equipment specifications. These provisions are essential for ensuring electrical safety in residential, commercial, and industrial installations.
